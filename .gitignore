@@ -1,0 +1,13 @@
+# Common ignores
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# TypeScript build output
+dist/
+
+# TypeScript cache
+*.tsbuildinfo

@@ -1,0 +1,43 @@
+# Зависимости
+node_modules
+npm-debug.log
+# package-lock.json НЕ исключаем - нужен для npm ci
+
+# Скомпилированный код
+dist
+
+# Логи
+*.log
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Документация
+README.md
+*.md
+
+# Планы
+plan-*.md
+
